@@ -1,8 +1,6 @@
 # Bug 报告：抖音开发者工具模拟器 tt.createWorker 在模拟器刷新后脚本不执行
 
-> 提交渠道：抖音开放平台开发者社区帮助中心
-> https://developer.open-douyin.com/forum/helpCenter/home/list
-> 或抖音开发者工具内「帮助 → 问题反馈」
+> 最小复现工程：https://github.com/hwei/douyin-ide-worker-bug-repro
 
 ## 环境
 
